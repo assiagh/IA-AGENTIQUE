@@ -1,0 +1,25 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	planner(planner)
+	retrieve(retrieve)
+	grade_relevance(grade_relevance)
+	rewrite_query(rewrite_query)
+	answer(answer)
+	memory_update(memory_update)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> planner;
+	answer --> memory_update;
+	grade_relevance -.-> answer;
+	grade_relevance -.-> rewrite_query;
+	planner --> retrieve;
+	retrieve --> grade_relevance;
+	rewrite_query --> retrieve;
+	memory_update --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

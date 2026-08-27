@@ -1,0 +1,102 @@
+[
+  {
+    "id": "S01",
+    "type": "simple",
+    "question": "What is an Oracle instance?"
+  },
+  {
+    "id": "S02",
+    "type": "simple",
+    "question": "What is the System Global Area (SGA)?"
+  },
+  {
+    "id": "S03",
+    "type": "simple",
+    "question": "What does the LGWR background process do?"
+  },
+  {
+    "id": "S04",
+    "type": "simple",
+    "question": "What is the difference between SGA and PGA memory sharing?"
+  },
+  {
+    "id": "S05",
+    "type": "simple",
+    "question": "What is an RMAN Backup Set?"
+  },
+  {
+    "id": "S06",
+    "type": "simple",
+    "question": "What is the purpose of an incremental level 1 backup?"
+  },
+  {
+    "id": "S07",
+    "type": "simple",
+    "question": "What mode must the database be in to execute online, hot backups?"
+  },
+  {
+    "id": "S08",
+    "type": "simple",
+    "question": "What is a logical tablespace?"
+  },
+  {
+    "id": "S09",
+    "type": "simple",
+    "question": "What is a physical datafile?"
+  },
+  {
+    "id": "S10",
+    "type": "simple",
+    "question": "What is Oracle ASM?"
+  },
+  {
+    "id": "C01",
+    "type": "complex",
+    "question": "Explain Oracle database startup stages from NOMOUNT to MOUNT and OPEN."
+  },
+  {
+    "id": "C02",
+    "type": "complex",
+    "question": "Contrast the operational impacts and transaction handling of SHUTDOWN IMMEDIATE versus SHUTDOWN ABORT."
+  },
+  {
+    "id": "C03",
+    "type": "complex",
+    "question": "How do the DBWn, LGWR, and CKPT background processes coordinate during a checkpoint?"
+  },
+  {
+    "id": "C04",
+    "type": "complex",
+    "question": "Design a backup strategy for a production system using RMAN level 0 and level 1 scripts."
+  },
+  {
+    "id": "C05",
+    "type": "complex",
+    "question": "Explain the database recovery steps after losing a physical datafile due to disk failure."
+  },
+  {
+    "id": "C06",
+    "type": "complex",
+    "question": "Describe how an administrator performs a Point-in-Time Recovery (PITR) to a specific timestamp."
+  },
+  {
+    "id": "C07",
+    "type": "complex",
+    "question": "Explain the role of the UNDO tablespace in maintaining transaction isolation and Read Consistency."
+  },
+  {
+    "id": "C08",
+    "type": "complex",
+    "question": "Describe how an administrator manages tablespace growth using AUTOEXTEND and adding datafiles."
+  },
+  {
+    "id": "C09",
+    "type": "complex",
+    "question": "Explain ASM redundancy levels (External, Normal, High) and how failure groups protect data."
+  },
+  {
+    "id": "C10",
+    "type": "complex",
+    "question": "Explain how RMAN restore and recovery operations work together using backups and redo logs."
+  }
+]
